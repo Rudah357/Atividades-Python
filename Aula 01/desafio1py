@@ -1,0 +1,10 @@
+
+conta = int(input("Quanto deu sua conta senhor?\n"))
+              
+gorjeta = conta * 0.10
+
+print(f"O preço da gorjeta é de R$ {gorjeta}")
+
+valor_final = float(gorjeta + conta)
+
+print(f"O valor final deu R${valor_final}")
