@@ -19,7 +19,7 @@ while True:
     elif palpite == secreto:
 
         print("PARABÉNS!!! VOCÊ ACERTOU O NÙMERO!!!\n")
-        print(f"Número de tentativas: {tentativas}")
+        print(f"Número de tentativas restantes: {tentativas}")
         break
 
     elif palpite < secreto:
